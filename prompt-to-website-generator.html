@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Prompt to Website Generator — Free Online | SiteForge</title><meta name="description" content="Describe your website in plain words and generate a complete editable site in local template mode."><meta name="keywords" content="ai website generator, prompt to website, text to website generator, website builder">
+<link rel="canonical" href="https://huain12.github.io/siteforge/prompt-to-website-generator.html"><meta name="theme-color" content="#0c0a09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SiteForge"><meta property="og:title" content="AI Prompt to Website Generator — Free Online | SiteForge"><meta property="og:description" content="Describe your website in plain words and generate a complete editable site in local template mode."><meta property="og:url" content="https://huain12.github.io/siteforge/prompt-to-website-generator.html"><meta property="og:image" content="https://huain12.github.io/siteforge/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Prompt to Website Generator — Free Online | SiteForge"><meta name="twitter:description" content="Describe your website in plain words and generate a complete editable site in local template mode."><meta name="twitter:image" content="https://huain12.github.io/siteforge/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "AI Prompt to Website Generator", "description": "Describe your website in plain words and generate a complete editable site in local template mode.", "url": "https://huain12.github.io/siteforge/prompt-to-website-generator.html", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/siteforge/"}, {"@type": "ListItem", "position": 2, "name": "AI Prompt to Website Generator", "item": "https://huain12.github.io/siteforge/prompt-to-website-generator.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this real AI?", "acceptedAnswer": {"@type": "Answer", "text": "It is a local template-generation mode: your words are matched to a site type, name and colour, then a full editable site is assembled. No external AI service is called, and the result is never presented as AI-written copy."}}, {"@type": "Question", "name": "What kinds of sites can I describe?", "acceptedAnswer": {"@type": "Answer", "text": "Business sites, portfolios, blogs, landing pages and simple shops. Include words like \u201cportfolio\u201d, \u201cblog\u201d, \u201cshop\u201d or \u201clanding page\u201d for the closest match."}}]}]</script></head>
+<body data-tool="prompt">
+<header class="top"><a class="logo" href="index.html"><span class="mark">S</span>SiteForge</a><nav class="main"><a href="index.html">Home</a><a href="url-to-website-generator.html">URL to Website</a><a href="prompt-to-website-generator.html">AI Prompt to Website</a><a href="business-website-generator.html">Business Website</a><a href="landing-page-generator.html">Landing Page</a><a href="portfolio-blog-generator.html">Portfolio & Blog Website</a></nav></header>
+<main class="wrap">
+<nav class="crumbs"><a href="index.html">Home</a> › AI Prompt to Website Generator</nav>
+<section style="padding-bottom:0"><p class="eyebrow">SiteForge tool</p><h1>AI Prompt to Website Generator</h1><p class="lede">Describe the website you want in one or two sentences. SiteForge detects the site type, name and colour and builds a complete editable website. This runs in local template-generation mode in your browser — no external AI API is used or claimed.</p></section>
+<div class="ad-slot" aria-label="Advertisement"></div><div class="ad-slot" aria-label="Advertisement"></div>
+<section style="padding-top:10px"><div class="panel"><label>Describe your website<textarea id="prompt" rows="3" placeholder="A portfolio for a photographer named Sara, elegant and dark"></textarea></label>
+<button class="btn" id="gen-btn" type="button" style="margin-top:14px">Generate website</button>
+<p class="note">Try: “A blue landing page for a fitness app called PulseFit” or “An online shop for handmade candles named Ember.”</p></div>
+<div id="analysis" style="margin-top:20px"></div></section>
+
+<div class="workspace">
+ <div class="panel" aria-label="Editor">
+  <h2 style="font-size:22px">Visual editor</h2>
+  <p class="note" id="sf-msg">Your generated website appears in the preview. Edit anything here — it updates live.</p>
+  <label>Site / brand name<input type="text" id="sf-name"></label>
+  <label>Headline<input type="text" id="sf-headline"></label>
+  <label>Sub-headline<textarea id="sf-sub" rows="3"></textarea></label>
+  <label>Button text<input type="text" id="sf-cta"></label>
+  <label>About text<textarea id="sf-about" rows="4"></textarea></label>
+  <label>Services / skills (one per line)<textarea id="sf-services" rows="4"></textarea></label>
+  <label>Highlights / projects / articles (one per line)<textarea id="sf-items" rows="4"></textarea></label>
+  <div class="row"><div><label>Brand colour<input type="color" id="sf-color"></label></div>
+  <div><label>Background<input type="color" id="sf-bg"></label></div>
+  <div><label>Font<select id="sf-font"><option value="modern">Modern</option><option value="serif">Serif</option><option value="rounded">Rounded</option><option value="elegant">Elegant</option><option value="mono">Mono</option></select></label></div></div>
+  <label>Logo image (optional)<input type="file" id="sf-logo" accept="image/*"></label>
+  <div class="row"><div><label>Contact email<input type="email" id="sf-email"></label></div>
+  <div><label>Phone<input type="text" id="sf-phone"></label></div></div>
+  <h3 style="margin-top:22px">Sections</h3>
+  <div id="sf-sections"></div>
+  <div class="row" style="margin-top:12px"><select id="sf-new-section"><option>hero</option><option>about</option><option>services</option><option>features</option><option>projects</option><option>products</option><option>articles</option><option>pricing</option><option>faq</option><option>testimonial</option><option>cta</option><option>contact</option></select>
+  <button class="mini" id="sf-add-section" type="button">Add section</button></div>
+ </div>
+ <div class="previewbox">
+  <div class="toolbar">
+   <button class="mini active" data-device="desktop" type="button">Desktop</button>
+   <button class="mini" data-device="tablet" type="button">Tablet</button>
+   <button class="mini" data-device="mobile" type="button">Mobile</button>
+   <span style="flex:1"></span>
+   <button class="mini" id="sf-undo" type="button">Undo</button>
+   <button class="mini" id="sf-redo" type="button">Redo</button>
+   <button class="mini" id="sf-reset" type="button">Reset</button>
+  </div>
+  <iframe id="sf-preview" title="Live website preview"></iframe>
+  <div class="toolbar" style="margin-top:14px">
+   <button class="btn" id="sf-export-zip" type="button">Download ZIP (HTML + CSS + JS)</button>
+   <button class="btn ghost" id="sf-export-html" type="button">Download single HTML file</button>
+  </div>
+  <p class="note">The ZIP contains index.html, style.css, script.js and a README. Upload it to GitHub Pages, Netlify or any web host. The code is yours to edit.</p>
+ </div>
+</div>
+<div class="ad-slot" aria-label="Advertisement"></div><div class="ad-slot" aria-label="Advertisement"></div>
+<section><h2>How it works</h2><div class="steps"><div class="step"><h3>1. Describe it</h3><p>Business, portfolio, blog, landing page or shop — mention a name and colour if you have them.</p></div><div class="step"><h3>2. Generate</h3><p>Template mode builds matching sections instantly, in your browser.</p></div><div class="step"><h3>3. Edit & export</h3><p>Refine every word in the visual editor and download the ZIP.</p></div></div></section>
+<div class="ad-slot" aria-label="Advertisement"></div><div class="ad-slot" aria-label="Advertisement"></div>
+<section class="faq"><h2>Frequently asked questions</h2><details><summary>Is this real AI?</summary><p>It is a local template-generation mode: your words are matched to a site type, name and colour, then a full editable site is assembled. No external AI service is called, and the result is never presented as AI-written copy.</p></details><details><summary>What kinds of sites can I describe?</summary><p>Business sites, portfolios, blogs, landing pages and simple shops. Include words like “portfolio”, “blog”, “shop” or “landing page” for the closest match.</p></details></section>
+<div class="ad-slot" aria-label="Advertisement"></div><div class="ad-slot" aria-label="Advertisement"></div>
+<section class="related"><h2>Related tools</h2><a href="url-to-website-generator.html">URL to Website Generator</a><a href="business-website-generator.html">Business Website Generator</a><a href="landing-page-generator.html">Landing Page Generator</a><a href="portfolio-blog-generator.html">Portfolio & Blog Website Generator</a></section>
+<div class="ad-slot" aria-label="Advertisement"></div><div class="ad-slot" aria-label="Advertisement"></div></main>
+<footer class="site"><div><a class="logo" href="index.html"><span class="mark">S</span>SiteForge</a><p>Build a real website in your browser.<br>Export clean HTML, CSS and JavaScript.</p></div>
+<div><strong>Tools</strong><a href="url-to-website-generator.html">URL to Website Generator</a><a href="prompt-to-website-generator.html">AI Prompt to Website Generator</a><a href="business-website-generator.html">Business Website Generator</a><a href="landing-page-generator.html">Landing Page Generator</a><a href="portfolio-blog-generator.html">Portfolio & Blog Website Generator</a></div>
+<div><strong>Site</strong><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+<div><strong>More free tools</strong><a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a><a href="https://huain12.github.io/instagram-tools/">Instagram Tools</a><a href="https://huain12.github.io/facebook-tools/">Facebook Tools</a><a href="https://huain12.github.io/pinterest-tools/">Pinterest Tools</a><a href="https://huain12.github.io/tiktok-tools/">TikTok Tools</a><a href="https://huain12.github.io/x-tools/">X Tools</a><a href="https://huain12.github.io/transcriptpro/">TranscriptPro</a><a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a><a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="assets/forge.js"></script><script src="assets/ads.js"></script>
+</body></html>
